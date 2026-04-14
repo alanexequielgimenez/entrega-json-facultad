@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana",
+    "apellido": "Pérez",
+    "email": "ana.perez@gmail.com",
+    "contrasena": "Ana12345*",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Luis",
+    "apellido": "Gómez",
+    "email": "luis.gomez@gmail.com",
+    "contrasena": "Lgomez2024#",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Carla",
+    "apellido": "Martínez",
+    "email": "carla.martinez@gmail.com",
+    "contrasena": "CarlaPass!9",
+    "activo": false
+  },
+  {
+    "id": 4,
+    "nombre": "Julián",
+    "apellido": "Ruiz",
+    "email": "julian.ruiz@gmail.com",
+    "contrasena": "Julian_456",
+    "activo": true
+  }
+]

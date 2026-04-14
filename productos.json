@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "nombre": "Mouse Gamer RGB",
+    "desc": "Mouse óptico 7200 DPI con iluminación RGB",
+    "precio": 25999.99,
+    "imagen": "https://example.com/img/mouse-rgb.jpg",
+    "stock": true
+  },
+  {
+    "id": 102,
+    "nombre": "Teclado Mecánico TKL",
+    "desc": "Teclado mecánico con switches red y formato TKL",
+    "precio": 58999.5,
+    "imagen": "https://example.com/img/teclado-tkl.jpg",
+    "stock": true
+  },
+  {
+    "id": 103,
+    "nombre": "Auriculares Inalámbricos Pro",
+    "desc": "Auriculares bluetooth con micrófono y cancelación pasiva",
+    "precio": 74999,
+    "imagen": "https://example.com/img/auriculares-pro.jpg",
+    "stock": true
+  },
+  {
+    "id": 104,
+    "nombre": "Webcam Full HD",
+    "desc": "Webcam 1080p con micrófono integrado",
+    "precio": 31990,
+    "imagen": "https://example.com/img/webcam-fhd.jpg",
+    "stock": false
+  },
+  {
+    "id": 105,
+    "nombre": "Pad Mouse XL",
+    "desc": "Superficie textil antideslizante tamaño XL",
+    "precio": 12999,
+    "imagen": "https://example.com/img/pad-xl.jpg",
+    "stock": true
+  }
+]

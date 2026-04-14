@@ -1,0 +1,60 @@
+[
+  {
+    "id": 5001,
+    "id_usuario": 1,
+    "fecha": "2026-03-20",
+    "total": 71998.49,
+    "direccion": "Av. Siempre Viva 742, Buenos Aires",
+    "pagado": true,
+    "envio_express": false,
+    "productos": [
+      {
+        "id_producto": 101,
+        "cantidad": 1,
+        "precio_unitario": 25999.99
+      },
+      {
+        "id_producto": 102,
+        "cantidad": 1,
+        "precio_unitario": 58999.5
+      }
+    ]
+  },
+  {
+    "id": 5002,
+    "id_usuario": 2,
+    "fecha": "2026-03-22",
+    "total": 100997,
+    "direccion": "Calle 12 N° 455, La Plata",
+    "pagado": true,
+    "envio_express": true,
+    "productos": [
+      {
+        "id_producto": 103,
+        "cantidad": 1,
+        "precio_unitario": 74999
+      },
+      {
+        "id_producto": 105,
+        "cantidad": 2,
+        "precio_unitario": 12999
+      }
+    ]
+  },
+  {
+    "id": 5003,
+    "id_usuario": 4,
+    "fecha": "2026-03-25",
+    "total": 31990,
+    "direccion": "San Martín 1234, Córdoba",
+    "pagado": false,
+    "envio_express": false,
+    "productos": [
+      {
+        "id_producto": 104,
+        "cantidad": 1,
+        "precio_unitario": 31990
+      }
+    ]
+  }
+]
